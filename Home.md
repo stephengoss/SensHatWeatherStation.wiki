@@ -2,6 +2,8 @@ Welcome to the SensHatWeatherStation wiki!
 
 This is a python script for a raspberry pi connected to a sens hat to work as a weather station.
 
+Based on code originally created by John M. Wargo https://johnwargo.github.io/
+
 It supports the temperature sensor in the sens hat (not accurate as it is too close to the cpu).
 a DS18B20 external sensor, this it will detect and use if present.
 
