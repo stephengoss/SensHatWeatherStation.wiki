@@ -12,7 +12,6 @@ Sends the values to the IBM underground weather server.
 Displays a graphic of a tick to indicate that the upload was successful and a cross if not.
 
 If the temperature is dropping a blue down arrow is shown if the temperature is rising it shows a red up arrow.
+If the temperature is stable a blue bar is displayed.
 
 The brightness of the display is brighter in day than in night (saves power and reduces environmental light pollution).
-
-
